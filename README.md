@@ -23,7 +23,7 @@ Users can offer skills, request learning sessions, or chat with mentors — prom
 - 🔐 **Secure JWT-based authentication**  
 - 👤 **Skills Section to add, update, and manage your skills**  
 - 🔎 **Explore section to discover skills offered by others**  
-- 💬 **Real-time chat between mentors and learners**  
+- 💬 **Interactive mentor-learner chat powered by automated React polling**  
 - 📱 **Responsive design across devices**  
 - 🌍 **Community-driven collaborative learning**
 ---
@@ -32,7 +32,7 @@ Users can offer skills, request learning sessions, or chat with mentors — prom
 
 * Develop an interactive, secure skill-sharing platform
 * Provide personalized dashboards for learners & mentors
-* Enable real-time collaboration and communication
+* Enable nearly real-time collaboration and communication
 * Support **technical skills** (web dev, programming, DS)
 * Support **life skills** (leadership, communication, teamwork)
 * Encourage **lifelong learning & inclusivity**
